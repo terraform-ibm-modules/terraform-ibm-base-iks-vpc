@@ -49,8 +49,6 @@ By default, the module automatically downloads the required dependant binaries (
     </ul>
     ℹ️ Ctrl/Cmd+Click or right-click on the Schematics deploy button to open in a new tab.
   </li>
-  <li><a href="https://github.com/terraform-ibm-modules/terraform-ibm-base-iks-vpc/tree/main/solutions">Deployable Architectures</a>
-  </li>
   <li><a href="#contributing">Contributing</a></li>
 </ul>
 <!-- END OVERVIEW HOOK -->
