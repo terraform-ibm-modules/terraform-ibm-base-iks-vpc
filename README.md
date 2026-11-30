@@ -49,6 +49,8 @@ By default, the module automatically downloads the required dependant binaries (
     </ul>
     ℹ️ Ctrl/Cmd+Click or right-click on the Schematics deploy button to open in a new tab.
   </li>
+  <li><a href="https://github.com/terraform-ibm-modules/terraform-ibm-base-iks-vpc/tree/main/solutions">Deployable Architectures</a>
+  </li>
   <li><a href="#contributing">Contributing</a></li>
 </ul>
 <!-- END OVERVIEW HOOK -->
@@ -190,7 +192,7 @@ Optionally, you need the following permissions to attach Access Management tags 
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0 |
 | <a name="requirement_ibm"></a> [ibm](#requirement\_ibm) | >= 1.86.0, < 3.0.0 |
-| <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) | >= 2.16.1, < 4.0.0 |
+| <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) | >= 3.0.0, < 4.0.0 |
 | <a name="requirement_time"></a> [time](#requirement\_time) | >= 0.9.1, < 1.0.0 |
 
 ### Modules
